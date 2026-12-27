@@ -1,0 +1,962 @@
+<!doctype html>
+
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon.png" type="image/png" sizes="32x32">
+<title>Революция в фотографии — Мультимедиа Арт Музей</title>
+<meta name="description" content="Куратор: Ольга Свиблова">
+<link rel="preload" href="/assets/mamm/fonts/tt-firs-neue-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/mamm/fonts/tt-firs-neue-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/mamm/fonts/tt-firs-neue-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/mamm/css/style.css?v=1797500821">
+<link rel="alternate" hreflang="ru" href="https://mamm.art/exhibitions/revolution-in-photography/">
+<link rel="alternate" hreflang="en" href="https://mamm.art/en/exhibitions/revolution-in-photography/"><script>
+document.documentElement.className += ' js';
+(function () { try {
+  var s = JSON.parse(localStorage.getItem('mamm-a11y') || 'null');
+  if (!s || !s.on) return;
+  var h = document.documentElement;
+  h.setAttribute('data-a11y', 'on');
+  ['font', 'theme', 'images', 'spacing', 'serif'].forEach(function (k) {
+    var v = s[k];
+    if (v !== undefined && v !== null && v !== 0 && v !== '0' && v !== '' && v !== 'on') h.setAttribute('data-a11y-' + k, v);
+  });
+} catch (e) { } })();
+/* Примерка красного: ?red=ff1a1a красит сайт этим цветом до конца
+   сессии — перелистывание страниц его держит, — ?red=off снимает.
+   В схемах для слабовидящих не работает: там красный нарочно гаснет. */
+(function () { try {
+  var m = location.search.match(/[?&]red=([0-9a-f]+|off)/i);
+  if (m) { if (m[1].toLowerCase() === 'off') sessionStorage.removeItem('mamm-red'); else if (m[1].length === 6) sessionStorage.setItem('mamm-red', m[1]); }
+  var r = sessionStorage.getItem('mamm-red');
+  var h = document.documentElement;
+  if (r && !h.hasAttribute('data-a11y-theme')) h.style.setProperty('--red', '#' + r);
+} catch (e) { } })();
+/* Подложка ленты кадров: тёмную, если смотрящий её выбирал
+   (localStorage, mamm-strip), ставим до первой отрисовки — иначе
+   лента мигнёт светлой. Переключатель — в самой ленте, main.js,
+   «Подложка ленты». */
+(function () { try {
+  if (localStorage.getItem('mamm-strip') === 'dark') document.documentElement.setAttribute('data-strip', 'dark');
+} catch (e) { } })();
+</script><script src="https://bilet.mos.ru/shared/mosbilet/mosbilet_link_v2.js" charset="UTF-8" defer
+  data-mosbilet-href="https://bilet.mos.ru/venues/223211/?utm_source=sticky-banner"
+  data-mosbilet-position="left"
+  data-mosbilet-variant="red"
+  data-mosbilet-zindex="29"
+  data-mosbilet-class="mamm-mosbilet"></script><script type="module" src="/assets/components/minishop2/js/web/vanilajs/default.js?v=f4300f1c88"></script>
+<script>miniShop2Config = {"cartClassPath":"\/assets\/components\/minishop2\/js\/web\/vanilajs\/modules\/mscart.class.js","cartClassName":"MsCart","orderClassPath":"\/assets\/components\/minishop2\/js\/web\/vanilajs\/modules\/msorder.class.js","orderClassName":"MsOrder","notifyClassPath":"\/assets\/components\/minishop2\/js\/web\/vanilajs\/modules\/msizitoast.class.js","notifyClassName":"MsIziToast","notifySettingsPath":"\/assets\/mamm\/js\/ms2-notify.json","cssUrl":"\/assets\/components\/minishop2\/css\/web\/","jsUrl":"\/assets\/components\/minishop2\/js\/web\/","actionUrl":"\/assets\/components\/minishop2\/action.php","ctx":"web","price_format":[0,",","\u00a0"],"price_format_no_zeros":false,"weight_format":[3,"."," "],"weight_format_no_zeros":true};</script>
+</head>
+<body>
+
+<a class="header__skip" href="#main">Перейти к содержанию</a>
+
+<div class="container">
+
+  <section class="a11y" id="a11y" aria-label="Версия для слабовидящих" hidden>
+  <div class="a11y__group">
+    <span class="a11y__label">Размер шрифта</span>
+    <div class="a11y__buttons" role="group" aria-label="Размер шрифта">
+      <button class="a11y__btn" type="button" data-a11y="font" data-value="0" aria-pressed="true" aria-label="Обычный">A</button>
+      <button class="a11y__btn" type="button" data-a11y="font" data-value="1" aria-pressed="false" aria-label="Крупный">A+</button>
+      <button class="a11y__btn" type="button" data-a11y="font" data-value="2" aria-pressed="false" aria-label="Очень крупный">A++</button>
+    </div>
+  </div>
+  <div class="a11y__group">
+    <span class="a11y__label">Цвета</span>
+    <div class="a11y__buttons" role="group" aria-label="Цвета">
+      <button class="a11y__btn a11y__btn--swatch" type="button" data-a11y="theme" data-value="0" aria-pressed="true" aria-label="Черным по белому" style="--sw-bg:#fff;--sw-text:#000">Ц</button>
+      <button class="a11y__btn a11y__btn--swatch" type="button" data-a11y="theme" data-value="wb" aria-pressed="false" aria-label="Белым по черному" style="--sw-bg:#000;--sw-text:#fff">Ц</button>
+      <button class="a11y__btn a11y__btn--swatch" type="button" data-a11y="theme" data-value="blue" aria-pressed="false" aria-label="Синим по голубому" style="--sw-bg:#9dd1ff;--sw-text:#063462">Ц</button>
+      <button class="a11y__btn a11y__btn--swatch" type="button" data-a11y="theme" data-value="brown" aria-pressed="false" aria-label="Коричневым по бежевому" style="--sw-bg:#f7f3d6;--sw-text:#4d4b43">Ц</button>
+    </div>
+  </div>
+  <div class="a11y__group">
+    <span class="a11y__label">Изображения</span>
+    <div class="a11y__buttons" role="group" aria-label="Изображения">
+      <button class="a11y__btn" type="button" data-a11y="images" data-value="0" aria-pressed="true">Цветные</button>
+      <button class="a11y__btn" type="button" data-a11y="images" data-value="gray" aria-pressed="false">Черно-белые</button>
+      <button class="a11y__btn" type="button" data-a11y="images" data-value="off" aria-pressed="false">Выключены</button>
+    </div>
+  </div>
+  <div class="a11y__group">
+    <span class="a11y__label">Интервал между буквами</span>
+    <div class="a11y__buttons" role="group" aria-label="Интервал между буквами">
+      <button class="a11y__btn" type="button" data-a11y="spacing" data-value="0" aria-pressed="true">Обычный</button>
+      <button class="a11y__btn" type="button" data-a11y="spacing" data-value="1" aria-pressed="false">Средний</button>
+      <button class="a11y__btn" type="button" data-a11y="spacing" data-value="2" aria-pressed="false">Большой</button>
+    </div>
+  </div>
+  <div class="a11y__group">
+    <span class="a11y__label">Шрифт</span>
+    <div class="a11y__buttons" role="group" aria-label="Шрифт">
+      <button class="a11y__btn" type="button" data-a11y="serif" data-value="0" aria-pressed="true">Без засечек</button>
+      <button class="a11y__btn a11y__btn--serif" type="button" data-a11y="serif" data-value="1" aria-pressed="false">С засечками</button>
+    </div>
+  </div>
+  <button class="a11y__off" type="button" data-a11y="off">Обычная версия сайта</button>
+</section>  <header class="header grid">
+    
+    <span class="header__glass" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+    <a class="header__brand col col--6 col--md-4 col--lg-3" href="/" aria-label="Мультимедиа Арт Музей, на главную">
+      
+      <svg class="header__logo header__logo--wide" viewBox="0 0 776.9 174.4" width="777" height="174" fill="currentColor" role="img" aria-hidden="true" focusable="false">
+  <g>
+    <path d="M11,167.6h-2.4l-5.5-12.4v14.4H0v-19.5h3.8l6.1,13.8,6.1-13.8h3.7v19.5h-3.2v-14.3l-5.5,12.3Z"/>
+    <path d="M25.5,169.6v-2.8h2.4c.7,0,1.3-.1,1.7-.5.4-.3.9-.9,1.3-1.7l-6.9-14.6h3.3l5.1,11.1,4.9-11.1h3.3l-7.1,15.4c-.7,1.5-1.5,2.6-2.3,3.2-.8.6-1.9.9-3.3.9h-2.5Z"/>
+    <path d="M41.7,169.6v-2.8h1.6c.4,0,.8-.1,1-.3.2-.2.3-.6.4-1.1l1.7-15.3h11.9v19.5h-3.3v-16.7h-5.8l-1.5,12.7c-.2,1.4-.6,2.5-1.2,3.1-.6.6-1.6.9-2.8.9h-2Z"/>
+    <path d="M64.2,169.6v-19.5h3.3v7.6h4.5c1.3,0,2.5.2,3.4.7,1,.5,1.7,1.2,2.3,2.1s.8,1.9.8,3.1-.3,2.3-.8,3.1c-.5.9-1.3,1.6-2.3,2.1-1,.5-2.1.8-3.4.8h-7.7ZM71.9,160.5h-4.5v6.3h4.5c1,0,1.7-.3,2.3-.8.6-.6.8-1.3.8-2.4s-.3-1.7-.8-2.3c-.6-.6-1.3-.8-2.3-.8Z"/>
+    <path d="M88.1,169.6h-3.3v-16.7h-5.8v-2.8h14.8v2.8h-5.8v16.7Z"/>
+    <path d="M98.3,169.6v-19.5h3.3v14.4l8.9-14.4h3.4v19.5h-3.3v-14.5l-8.9,14.5h-3.4Z"/>
+    <path d="M130.8,167.6h-2.4l-5.5-12.4v14.4h-3.1v-19.5h3.8l6.1,13.8,6.1-13.8h3.7v19.5h-3.2v-14.3l-5.5,12.3Z"/>
+    <path d="M158.2,169.6h-12.8v-19.5h12.8v2.8h-9.5v5.4h9v2.8h-9v5.7h9.5v2.8Z"/>
+    <path d="M162,174.4v-7.6h1.9c.5,0,.8-.4,1.1-1.2.3-.8.5-1.8.6-3.2l1.4-12.4h12v16.7h2.1v7.6h-3.1v-4.8h-12.9v4.8h-3.1ZM168.7,162.9c-.1.8-.3,1.6-.4,2.3-.2.7-.4,1.2-.8,1.7h8.3v-13.9h-5.9l-1.1,10Z"/>
+    <path d="M185.8,169.6v-19.5h3.3v14.4l8.9-14.4h3.4v19.5h-3.3v-14.5l-8.9,14.5h-3.4Z"/>
+    <path d="M223.9,169.6h-3.5l-1.6-4.6h-8.1l-1.6,4.6h-3.4l7.3-19.5h3.6l7.3,19.5ZM211.7,162.2h6.1l-3-8.5-3.1,8.5Z"/>
+    <path d="M252.6,169.6h-3.5l-1.6-4.6h-8.1l-1.6,4.6h-3.4l7.3-19.5h3.6l7.3,19.5ZM240.3,162.2h6.1l-3-8.5-3.1,8.5Z"/>
+    <path d="M260.2,169.6h-3.3v-19.5h7.4c1.3,0,2.4.2,3.4.7,1,.5,1.7,1.2,2.3,2,.5.9.8,1.9.8,3.1s-.3,2.2-.8,3c-.5.9-1.3,1.6-2.3,2-1,.5-2.1.7-3.4.7h-4.2v7.9ZM264.3,152.9h-4.2v6.1h4.2c1,0,1.8-.3,2.3-.8.6-.5.8-1.3.8-2.2s-.3-1.7-.8-2.3c-.6-.5-1.3-.8-2.3-.8Z"/>
+    <path d="M283.3,169.6h-3.3v-16.7h-5.8v-2.8h14.8v2.8h-5.8v16.7Z"/>
+    <path d="M312.2,167.6h-2.4l-5.5-12.4v14.4h-3.1v-19.5h3.8l6.1,13.8,6.1-13.8h3.7v19.5h-3.2v-14.3l-5.5,12.3Z"/>
+    <path d="M326.7,169.6v-2.8h2.4c.7,0,1.3-.1,1.7-.5.4-.3.9-.9,1.3-1.7l-6.9-14.6h3.3l5.1,11.1,4.9-11.1h3.3l-7.1,15.4c-.7,1.5-1.5,2.6-2.3,3.2-.8.6-1.9.9-3.3.9h-2.5Z"/>
+    <path d="M352.2,170.1c-3.4,0-6-1.2-7.8-3.6l2.1-2.2c.7,1,1.5,1.7,2.4,2.2s2,.7,3.2.7,2.3-.3,3-.9c.8-.6,1.1-1.4,1.1-2.4s-.3-1.6-1-2.1c-.7-.5-1.6-.8-2.9-.8h-3.7v-2.8h3.7c1,0,1.8-.2,2.5-.7.6-.5.9-1.2.9-2s-.3-1.6-1-2.1c-.7-.5-1.6-.8-2.7-.8s-2,.2-2.8.7c-.8.4-1.6,1.2-2.2,2.2l-2.1-2.1c1.8-2.4,4.3-3.6,7.3-3.6s2.6.2,3.6.7c1,.4,1.8,1.1,2.4,1.9.6.8.9,1.7.9,2.8s-.3,1.8-.8,2.6c-.5.8-1.3,1.4-2.2,1.7,1.1.4,2,1,2.6,1.8.6.8.9,1.8.9,2.9s-.3,2.3-1,3.2c-.6.9-1.5,1.6-2.6,2.1-1.1.5-2.4.8-3.8.8Z"/>
+    <path d="M377.4,169.6h-12.8v-19.5h12.8v2.8h-9.5v5.4h9v2.8h-9v5.7h9.5v2.8Z"/>
+    <path d="M382.3,169.6v-19.5h3.3v14.4l8.9-14.4h3.4v19.5h-3.3v-14.5l-8.9,14.5h-3.4ZM390.1,148c-1.4,0-2.5-.3-3.4-1s-1.4-1.6-1.6-3h2.7c0,.7.3,1.3.7,1.6.4.3.9.5,1.6.5s1.2-.2,1.6-.5c.4-.3.6-.9.7-1.6h2.7c-.1,1.3-.7,2.3-1.6,3-.9.7-2,1-3.4,1Z"/>
+    <path d="M422.6,167.6h-2.4l-5.5-12.4v14.4h-3.1v-19.5h3.8l6.1,13.8,6.1-13.8h3.7v19.5h-3.2v-14.3l-5.5,12.3Z"/>
+    <path d="M446,170.1c-1.4,0-2.7-.3-3.9-.8s-2.2-1.2-3.1-2.1c-.9-.9-1.6-2-2-3.2-.5-1.2-.7-2.6-.7-4.1s.2-2.8.7-4c.5-1.2,1.2-2.3,2-3.2.9-.9,1.9-1.6,3.1-2.1,1.2-.5,2.5-.8,3.9-.8s2.7.3,3.9.8c1.2.5,2.2,1.2,3.1,2.1.9.9,1.6,2,2,3.2.5,1.2.7,2.6.7,4s-.2,2.8-.7,4.1-1.2,2.3-2,3.2c-.9.9-1.9,1.6-3.1,2.1s-2.5.8-3.9.8ZM446,167.1c1.3,0,2.4-.3,3.3-.9,1-.6,1.7-1.5,2.2-2.6.5-1.1.8-2.4.8-3.8s-.3-2.7-.8-3.8c-.5-1.1-1.3-1.9-2.2-2.6-1-.6-2.1-.9-3.3-.9s-2.3.3-3.3.9c-1,.6-1.7,1.5-2.2,2.6-.5,1.1-.8,2.4-.8,3.8s.3,2.7.8,3.8c.5,1.1,1.3,2,2.2,2.6,1,.6,2.1.9,3.3.9Z"/>
+    <path d="M474.9,164.2l2.2,2.2c-.8,1.1-1.9,2-3.3,2.7-1.3.7-2.7,1-4.2,1s-2.7-.3-3.8-.8c-1.2-.5-2.2-1.2-3.1-2.1-.9-.9-1.5-2-2-3.2-.5-1.2-.7-2.6-.7-4.1s.2-2.8.7-4.1c.5-1.2,1.2-2.3,2-3.2.9-.9,1.9-1.6,3.1-2.1,1.2-.5,2.5-.8,3.9-.8s2.9.3,4.2,1c1.3.6,2.3,1.5,3.2,2.7l-2.2,2.2c-.6-1-1.4-1.7-2.3-2.2-.9-.5-1.9-.8-3-.8s-2.3.3-3.2.9c-.9.6-1.7,1.5-2.2,2.6-.5,1.1-.8,2.4-.8,3.8s.3,2.7.8,3.8c.5,1.1,1.3,2,2.2,2.6.9.6,2,.9,3.2.9s2.1-.3,3-.8c.9-.5,1.6-1.3,2.3-2.2Z"/>
+    <path d="M484.8,169.6h-3.3v-19.5h3.3v9.1l8-9.1h4.1l-8.4,9.4,9.5,10.1h-4.5l-8.6-9.4v9.4Z"/>
+    <path d="M502.1,169.6v-19.5h7.7c1.2,0,2.2.2,3.1.6.9.4,1.6,1,2.1,1.8.5.8.8,1.7.8,2.7s-.2,1.7-.7,2.4c-.4.7-1,1.3-1.8,1.7,1,.4,1.8,1,2.4,1.8.6.8.9,1.8.9,2.9s-.3,2.1-.8,2.9c-.5.8-1.3,1.5-2.3,2-1,.5-2.1.7-3.4.7h-8ZM509.7,152.8h-4.3v5.4h4.3c.9,0,1.6-.2,2.1-.7.5-.5.8-1.2.8-2s-.3-1.5-.8-1.9c-.5-.5-1.2-.7-2.1-.7ZM505.4,166.9h4.8c1,0,1.8-.3,2.3-.8s.8-1.3.8-2.2-.3-1.6-.8-2.1c-.6-.5-1.3-.8-2.3-.8h-4.8v5.9Z"/>
+    <path d="M538,169.6h-3.5l-1.6-4.6h-8.1l-1.6,4.6h-3.4l7.3-19.5h3.6l7.3,19.5ZM525.8,162.2h6.1l-3-8.5-3.1,8.5Z"/>
+  </g>
+  <g>
+    <path d="M620.7,164.2l2.2,2.2c-.8,1.1-1.9,2-3.3,2.7-1.3.7-2.7,1-4.2,1s-2.7-.3-3.8-.8c-1.2-.5-2.2-1.2-3.1-2.1-.9-.9-1.5-2-2-3.2-.5-1.2-.7-2.6-.7-4.1s.2-2.8.7-4.1c.5-1.2,1.2-2.3,2-3.2.9-.9,1.9-1.6,3.1-2.1,1.2-.5,2.5-.8,3.9-.8s2.9.3,4.2,1c1.3.6,2.3,1.5,3.2,2.7l-2.2,2.2c-.6-1-1.4-1.7-2.3-2.2-.9-.5-1.9-.8-3-.8s-2.3.3-3.2.9c-.9.6-1.7,1.5-2.2,2.6-.5,1.1-.8,2.4-.8,3.8s.3,2.7.8,3.8c.5,1.1,1.3,2,2.2,2.6.9.6,2,.9,3.2.9s2.1-.3,3-.8c.9-.5,1.6-1.3,2.3-2.2Z"/>
+    <path d="M637.5,150.1h2.8v19.5h-3.3v-16.1l-4.6,3.5v-3.3l5.1-3.6Z"/>
+    <path d="M651.6,149.6c1.4,0,2.6.3,3.6.9,1,.6,1.9,1.5,2.5,2.6s.9,2.4.9,3.9c0,2.1-.6,4.2-1.7,6.3s-3.1,4.1-5.7,6.3h-4.3c1.9-1.6,3.5-3,4.6-4.2,1.1-1.2,2-2.4,2.7-3.5-.9.8-2,1.2-3.4,1.2s-2.3-.3-3.2-.8c-1-.5-1.7-1.3-2.3-2.3-.6-1-.8-2.1-.8-3.4s.3-2.5.9-3.6c.6-1,1.5-1.9,2.5-2.5s2.3-.9,3.7-.9ZM651.5,152.3c-1.1,0-2,.4-2.8,1.2-.7.8-1.1,1.8-1.1,3s.4,2.2,1.1,2.9c.7.8,1.7,1.1,2.8,1.1s2-.4,2.8-1.1c.7-.7,1.1-1.7,1.1-3s-.2-1.5-.5-2.1c-.3-.6-.8-1.1-1.4-1.5-.6-.4-1.2-.5-2-.5Z"/>
+    <path d="M668.5,149.6c1.4,0,2.6.3,3.6.9,1,.6,1.9,1.5,2.5,2.6s.9,2.4.9,3.9c0,2.1-.6,4.2-1.7,6.3s-3.1,4.1-5.7,6.3h-4.3c1.9-1.6,3.5-3,4.6-4.2,1.1-1.2,2-2.4,2.7-3.5-.9.8-2,1.2-3.4,1.2s-2.3-.3-3.2-.8c-1-.5-1.7-1.3-2.3-2.3-.6-1-.8-2.1-.8-3.4s.3-2.5.9-3.6c.6-1,1.5-1.9,2.5-2.5s2.3-.9,3.7-.9ZM668.5,152.3c-1.1,0-2,.4-2.8,1.2-.7.8-1.1,1.8-1.1,3s.4,2.2,1.1,2.9c.7.8,1.7,1.1,2.8,1.1s2-.4,2.8-1.1c.7-.7,1.1-1.7,1.1-3s-.2-1.5-.5-2.1c-.3-.6-.8-1.1-1.4-1.5-.6-.4-1.2-.5-2-.5Z"/>
+    <path d="M685,170.1c-1.4,0-2.6-.3-3.7-.9-1.1-.6-1.9-1.5-2.5-2.6-.6-1.1-.9-2.4-.9-3.9,0-2.2.6-4.2,1.8-6.3,1.2-2,3.1-4.1,5.7-6.3h4.3c-1.9,1.6-3.5,3-4.6,4.2-1.1,1.2-2,2.4-2.6,3.5.8-.8,1.9-1.2,3.3-1.2s2.3.3,3.2.8c1,.5,1.7,1.3,2.3,2.3.6,1,.8,2.1.8,3.4s-.3,2.5-.9,3.6c-.6,1-1.4,1.9-2.5,2.5-1.1.6-2.3.9-3.7.9ZM685,167.4c1.1,0,2.1-.4,2.8-1.2s1.1-1.8,1.1-3-.4-2.2-1.1-2.9-1.6-1.1-2.8-1.1-2,.4-2.8,1.1-1.1,1.7-1.1,3,.2,1.5.5,2.1c.3.6.8,1.1,1.4,1.5.6.4,1.2.5,2,.5Z"/>
+    <path d="M702.2,169.6v-19.5h11.9v2.8h-8.6v16.7h-3.3Z"/>
+    <path d="M725.1,170.1c-1.4,0-2.7-.3-3.9-.8s-2.2-1.2-3.1-2.1c-.9-.9-1.6-2-2-3.2-.5-1.2-.7-2.6-.7-4.1s.2-2.8.7-4c.5-1.2,1.2-2.3,2-3.2.9-.9,1.9-1.6,3.1-2.1,1.2-.5,2.5-.8,3.9-.8s2.7.3,3.9.8c1.2.5,2.2,1.2,3.1,2.1.9.9,1.6,2,2,3.2.5,1.2.7,2.6.7,4s-.2,2.8-.7,4.1-1.2,2.3-2,3.2c-.9.9-1.9,1.6-3.1,2.1s-2.5.8-3.9.8ZM725.1,167.1c1.3,0,2.4-.3,3.3-.9,1-.6,1.7-1.5,2.2-2.6.5-1.1.8-2.4.8-3.8s-.3-2.7-.8-3.8c-.5-1.1-1.3-1.9-2.2-2.6-1-.6-2.1-.9-3.3-.9s-2.3.3-3.3.9c-1,.6-1.7,1.5-2.2,2.6-.5,1.1-.8,2.4-.8,3.8s.3,2.7.8,3.8c.5,1.1,1.3,2,2.2,2.6,1,.6,2.1.9,3.3.9Z"/>
+    <path d="M736.5,174.4v-7.6h1.9c.5,0,.8-.4,1.1-1.2.3-.8.5-1.8.6-3.2l1.4-12.4h12v16.7h2.1v7.6h-3.1v-4.8h-12.9v4.8h-3.1ZM743.1,162.9c-.1.8-.3,1.6-.4,2.3-.2.7-.4,1.2-.8,1.7h8.3v-13.9h-5.9l-1.1,10Z"/>
+    <path d="M776.3,169.6h-3.5l-1.6-4.6h-8.1l-1.6,4.6h-3.4l7.3-19.5h3.6l7.3,19.5ZM764.1,162.2h6.1l-3-8.5-3.1,8.5Z"/>
+  </g>
+  <g>
+    <g>
+      <path d="M550.5,123.2L585,0h11.7l-34.5,123.2h-11.8Z" class="logo__dot"/>
+      <path d="M608.5,88.9l14.6-2c1.7,8.3,4.5,14.3,8.6,17.9,4,3.7,9,5.5,14.7,5.5s12.7-2.4,17.4-7.2c4.7-4.8,7.1-10.7,7.1-17.7s-2.2-12.3-6.6-16.6c-4.4-4.4-10-6.5-16.7-6.5s-6.2.5-10.3,1.6l1.6-12.8c1,.1,1.8.2,2.4.2,6.2,0,11.8-1.6,16.8-4.9,5-3.3,7.5-8.3,7.5-15s-1.8-9.8-5.4-13.3c-3.6-3.5-8.3-5.3-14.1-5.3s-10.4,1.8-14.2,5.4c-3.8,3.6-6.2,8.9-7.3,16.1l-14.6-2.6c1.8-9.8,5.9-17.4,12.2-22.8,6.3-5.4,14.2-8.1,23.6-8.1s12.5,1.4,18,4.2c5.5,2.8,9.7,6.6,12.6,11.4,2.9,4.8,4.3,9.9,4.3,15.4s-1.4,9.8-4.1,14.1c-2.8,4.2-6.9,7.6-12.3,10.1,7,1.6,12.5,5,16.4,10.1,3.9,5.1,5.9,11.5,5.9,19.2s-3.8,19.2-11.4,26.5c-7.6,7.2-17.2,10.8-28.8,10.8s-19.1-3.1-26-9.3c-6.9-6.2-10.8-14.3-11.8-24.2Z"/>
+      <path d="M699.3,61.6c0-14.1,1.4-25.4,4.3-34,2.9-8.6,7.2-15.2,12.9-19.9,5.7-4.7,12.9-7,21.6-7s12,1.3,16.8,3.9c4.8,2.6,8.8,6.3,11.9,11.1,3.1,4.8,5.6,10.8,7.4,17.7,1.8,7,2.7,16.3,2.7,28.2s-1.4,25.3-4.3,33.8c-2.9,8.6-7.2,15.2-12.9,19.9-5.7,4.7-12.9,7-21.7,7s-20.5-4.1-27.1-12.4c-7.9-9.9-11.8-26.1-11.8-48.4ZM714.3,61.6c0,19.6,2.3,32.6,6.9,39,4.6,6.5,10.2,9.7,16.9,9.7s12.4-3.2,16.9-9.8c4.6-6.5,6.9-19.5,6.9-39s-2.3-32.6-6.9-39.1c-4.6-6.4-10.3-9.7-17.1-9.7s-12.1,2.8-16.1,8.5c-5,7.3-7.6,20.7-7.6,40.2Z"/>
+    </g>
+    <g>
+      <path d="M193.5,70.3c-5.5,0-9.9,4.4-9.9,9.9,0,5.5,4.4,9.9,9.9,9.9s9.9-4.4,9.9-9.9c0-5.5-4.4-9.9-9.9-9.9Z" class="logo__dot"/>
+      <polygon points="494.5 .7 482.7 .7 453 101.9 452.2 101.9 422.2 .8 410.5 .8 380.9 101.7 380 101.7 350.6 .8 338.9 .8 309.4 101.5 308.4 101.5 278.7 .8 267 .8 237.3 101.3 236.4 101.3 199.5 .8 187.8 .8 150.7 101 149.8 101 120 .9 108.3 .9 78.6 100.8 77.6 100.8 47.8 .9 36.1 .9 1 119.2 12 122.5 41.5 21.6 42.3 21.6 71.6 122.4 84.1 122.4 84.1 122.4 113.7 21.9 114.4 21.9 143.7 122.4 156.3 122.4 193.2 22.1 194 22.1 230.8 122.4 242.8 122.4 272.4 22.3 273.1 22.3 302.4 122.4 315 122.4 344.3 22.5 345.1 22.5 374.4 122.3 386.4 122.3 415.9 22.8 416.7 22.8 446 122.3 458.8 122.3 488.2 23 488.9 23 518.2 122.4 529.7 119 494.5 .7"/>
+    </g>
+  </g>
+</svg>    </a>
+
+    
+    <div class="header__actions col col--6 col--md-8 col--lg-9">
+      
+      <a class="lang caps" href="/en/exhibitions/revolution-in-photography/" hreflang="en" title="Язык сайта">En</a>
+      
+      <a class="header__icon js-search-open" href="/search/"
+         aria-label="Поиск по сайту">
+        <svg class="icon-search" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+  <circle cx="8.5" cy="8.5" r="6" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M13 13l5 5" stroke="currentColor" stroke-width="1.6"/>
+</svg>      </a>
+
+      <button class="header__icon header__icon--menu js-menu-open" type="button"
+              aria-expanded="false" aria-controls="site-menu" aria-label="Меню" data-label-close="Закрыть">
+        
+        <svg class="header__burger" viewBox="0 0 30 20" fill="none" aria-hidden="true">
+          <path d="M3 5h24" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M3 10h24" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M3 15h24" stroke="currentColor" stroke-width="1.6"/>
+        </svg><svg class="header__burger header__burger--phone" viewBox="0 0 36 23" fill="none" aria-hidden="true">
+          <path d="M0 2h36" stroke="currentColor" stroke-width="3"/>
+          <path d="M0 11.5h36" stroke="currentColor" stroke-width="3"/>
+          <path d="M0 21h36" stroke="currentColor" stroke-width="3"/>
+        </svg>
+      </button>
+
+      
+            <a class="ticket ticket--out caps js-menu-open" href="https://widget.afisha.yandex.ru/w/events/933566?clientKey=c4501e7a-ffcd-4ec3-a9fd-052003351418&amp;regionId=213" target="_blank" rel="noopener"
+         role="button" aria-controls="ticket-menu" aria-expanded="false" aria-label="Билет" data-label-close="Закрыть">
+        <svg class="ticket__pic" viewBox="0 0 30.4 18.4" fill="none" aria-hidden="true">
+          <path d="M30.2996 0.100391V6.41973H29.1531C27.6581 6.41993 26.4627 7.64925 26.4627 9.2C26.4627 10.7508 27.6581 11.9801 29.1531 11.9803H30.2996V18.2996H0.100391V11.9803H1.24688C2.74194 11.9801 3.9373 10.7508 3.9373 9.2C3.9373 7.64925 2.74194 6.41993 1.24688 6.41973H0.100391V0.100391H30.2996ZM21.5789 15.9402H28.0066V14.1824C25.8143 13.6431 24.1698 11.6165 24.1697 9.2C24.1697 6.78359 25.8138 4.74432 28.0066 4.20488V2.45977H21.5789V15.9402ZM2.39336 4.20586C4.58606 4.74513 6.23027 6.78357 6.23027 9.2C6.23027 11.6167 4.58574 13.6432 2.39336 14.1824V15.9402H19.2859V2.45977H2.39336V4.20586Z"
+                fill="currentColor" stroke="currentColor" stroke-width="0.2"/>
+        </svg><svg class="ticket__pic ticket__pic--line" viewBox="0 0 40.4 23.4" fill="none" aria-hidden="true">
+          <path d="M40.2996 0.100391V8.11992H38.7C36.5207 8.11992 34.7996 9.71449 34.7996 11.7C34.7996 13.6855 36.5207 15.2801 38.7 15.2801H40.2996V23.2996H0.100391V0.100391H40.2996ZM27.7996 20.3396H37.1004V18.0467C33.9681 17.3736 31.6004 14.7937 31.6004 11.7C31.6004 8.60644 33.9676 6.01089 37.1004 5.3377V3.06035H27.7996V20.3396ZM3.29961 20.3396H24.6004V3.06035H3.29961V20.3396Z"
+                fill="currentColor"/>
+        </svg><span class="ticket__word">Билет</span></a>
+    </div>
+  </header>
+
+
+<a class="cart-pill js-cart-pill" href="/shop/cart/" hidden
+   aria-label="Корзина">
+  <svg class="cart-pill__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <path d="M4 10h16l-2 10H6z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="miter" stroke-linecap="butt"/>
+    <path d="M8 10V4h8v6" stroke="currentColor" stroke-width="2.2" stroke-linejoin="miter" stroke-linecap="butt"/>
+  </svg>
+  <span class="cart-pill__sum" aria-hidden="true"><span class="odo js-cart-sum"></span>&nbsp;₽</span>
+</a>
+  <main id="main" class="section exhibition">
+
+    <div class="exhibition__intro">
+
+      <div class="grid exhibition-head reveal">
+      <nav class="breadcrumbs col col--12" aria-label="Вы здесь"><ol class="breadcrumbs__list"><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/">Главная</a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/exhibitions/">Выставки</a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/exhibitions/2008/">2008</a></li></ol></nav>
+        
+                                          <p class="head-date col col--12 col--md-10"><time datetime="2008-02-07">7<span class="head-date__sep">.</span>02</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2008-04-27">27<span class="head-date__sep">.</span>04<span class="head-date__sep">.</span>2008</time></p>        
+                        <h1 class="col col--12 col--md-12"><a class="title__author" href="/authors/rodtchenko/">Александр Родченко</a><span class="title__sep">&nbsp;\ </span>Революция в фотографии</h1>
+        
+                      </div>
+
+      
+      
+                                          
+                                          
+            
+      
+            
+      <div class="filmstrip reveal js-filmstrip">
+        <ul class="filmstrip__track" tabindex="0" role="region" aria-label="Фотографии выставки, прокрутка по горизонтали">
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Лестница. 1930. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/ebe778658ae7d07d087d62d94faa9ebc.17656d33e84b8b8b5ea3f99ca127a6d2.webp"
+                                  fetchpriority="high" decoding="async"
+                 width="663" height="487" style="--w:663;--h:487"                 alt="Революция в фотографии. Кадр 1">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Пожарная лестница. Из серии «Дом на Мясницкой улице». 1925. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/407669a9d24856eff565879ba70de53d.2e0c4ddadb6eb232a2bac4198dd779a0.webp"
+                                   decoding="async"
+                 width="360" height="487" style="--w:360;--h:487"                 alt="Революция в фотографии. Кадр 2">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Колонна спортивного общества Динамо. 1932 (1935). Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/f702a4cb359cdbefc34a609847a7b878.35b9c88a6153f80002f182362666bc1e.webp"
+                                   loading="lazy" decoding="async"
+                 width="600" height="487" style="--w:600;--h:487"                 alt="Революция в фотографии. Кадр 3">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Лиля Брик. Портрет для рекламного плаката «КНИГИ». 1924. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/a123712e07599a01a3ccb0f7b663d545.0162f1ff7c54306ee6095e08a63af6d9.webp"
+                                   loading="lazy" decoding="async"
+                 width="382" height="487" style="--w:382;--h:487"                 alt="Революция в фотографии. Кадр 4">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Охранник рядом с Шуховской башней. 1929. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/dc48d309055e9de846a77bf9027e1394.ce78d7c38a84db8b0ef683d8e32777b2.webp"
+                                   loading="lazy" decoding="async"
+                 width="343" height="487" style="--w:343;--h:487"                 alt="Революция в фотографии. Кадр 5">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Девушки с платками. 1935. Частная коллекция. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/a8322324f532e93c14016f0a081cf965.7c617a741f9fadcde8618f82b7685d16.webp"
+                                   loading="lazy" decoding="async"
+                 width="645" height="487" style="--w:645;--h:487"                 alt="Революция в фотографии. Кадр 6">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Пионер-трубач. 1930. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/acc5113852116b6815cfa15d5a26a7a3.b1ff2cbf5c78d85167541d1805455ac2.webp"
+                                   loading="lazy" decoding="async"
+                 width="422" height="487" style="--w:422;--h:487"                 alt="Революция в фотографии. Кадр 7">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Портрет матери фотографа. 1924. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/b04ac463eba7a64b72c9fe5572ada5e3.ed780a37a4f94b458f7e565d8397063e.webp"
+                                   loading="lazy" decoding="async"
+                 width="326" height="450" style="--w:326;--h:450"                 alt="Революция в фотографии. Кадр 8">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Поэт Владимир Маяковский. 1924. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/1dd4cb90682e5689eb1075421c73be57.950e08973852bed2ea3c4be38c9e9994.webp"
+                                   loading="lazy" decoding="async"
+                 width="288" height="450" style="--w:288;--h:450"                 alt="Революция в фотографии. Кадр 9">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Скачки. 1935. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/7a0657d62de2e9c9040ea76946207208.35376ccbbda2f35e08a009d5a130d247.webp"
+                                   loading="lazy" decoding="async"
+                 width="450" height="333" style="--w:450;--h:333"                 alt="Революция в фотографии. Кадр 10">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Девушка с лейкой. 1934. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/0619a68e4f953c0bc867deed84b7d7b0.4ed112d179b024764a2bfb9dc939c357.webp"
+                                   loading="lazy" decoding="async"
+                 width="314" height="450" style="--w:314;--h:450"                 alt="Революция в фотографии. Кадр 11">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Люди, идущие на демонстрацию. 1928 (1933). Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/3165003c0c27c4ad533f2535bfacff16.58a0e908777edd8985bc55018c9ab8dc.webp"
+                                   loading="lazy" decoding="async"
+                 width="326" height="487" style="--w:326;--h:487"                 alt="Революция в фотографии. Кадр 12">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Степанова на балконе. 1928. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/5fb8e45d251c9544921abed2d2ed68c0.08f456742d8dafd0e4567ce21df0df43.webp"
+                                   loading="lazy" decoding="async"
+                 width="310" height="487" style="--w:310;--h:487"                 alt="Революция в фотографии. Кадр 13">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Радиослушатель. 1929. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/1f13da6c93dd520950e40faf4ce1901d.9ea49ce0bde44c6bce036edf40df7b43.webp"
+                                   loading="lazy" decoding="async"
+                 width="601" height="487" style="--w:601;--h:487"                 alt="Революция в фотографии. Кадр 14">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Обложка книги «Про это» Владимира Маяковского. 1923. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/9a389037baf62d06be9c32a287084737.cc9d1ee01e200ac3bacfbff914654201.webp"
+                                   loading="lazy" decoding="async"
+                 width="322" height="487" style="--w:322;--h:487"                 alt="Революция в фотографии. Кадр 15">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Балконы. Угол дома. 1925. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/49e6f3119532d7f2c4129edfe83246ad.0da5f7e76d35fa5e37378f439ccd2279.webp"
+                                   loading="lazy" decoding="async"
+                 width="383" height="487" style="--w:383;--h:487"                 alt="Революция в фотографии. Кадр 16">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Сосны. Пушкино. 1927. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/e4620f9b33efc428ff0ba4204a22f891.b4bc49fda55cfb37ea1b8148e32ecf89.webp"
+                                   loading="lazy" decoding="async"
+                 width="383" height="487" style="--w:383;--h:487"                 alt="Революция в фотографии. Кадр 17">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Пионерка. 1930. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/9eed30c87eac6e396e7655aca082c0d6.ad3e0ff808210f20fe46d6fc2dd362a4.webp"
+                                   loading="lazy" decoding="async"
+                 width="368" height="487" style="--w:368;--h:487"                 alt="Революция в фотографии. Кадр 18">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко. Спортсмены на Красной площади. 1935. Авторская печать. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/c274229a2af62325838a9097d8130a40.9a96ecbf614e34f1d7a19df26bb77632.webp"
+                                   loading="lazy" decoding="async"
+                 width="730" height="481" style="--w:730;--h:481"                 alt="Революция в фотографии. Кадр 19">
+          </li>
+                    
+                    
+                    <li class="filmstrip__slide" data-caption="Александр Родченко и Варвара Степанова. Юные планеристы. Эскиз разворота для журнала «СССР на стройке». 1933. Картон, фотомонтаж. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»">
+            
+            
+            <img class="filmstrip__image" src="/assets/components/phpthumbof/cache/4f25155cc7593a0b24f3e77917ef0394.40affc3ebe302e192a8ab46e215ab44e.webp"
+                                   loading="lazy" decoding="async"
+                 width="695" height="487" style="--w:695;--h:487"                 alt="Революция в фотографии. Кадр 20">
+          </li>
+                  </ul>
+
+        <div class="filmstrip__bar" aria-hidden="true"></div>
+        <div class="grid">
+          
+                    <p class="filmstrip__caption js-filmstrip-caption col col--12 col--md-5 col--lg-3">Александр Родченко. Лестница. 1930. Собрание музея «Московский Дом Фотографии». © A. Родченко — В. Степанова архив. © Музей «Московский Дом Фотографии»</p>
+          
+                    
+          
+<button class="tone js-tone col col--md-3 col--md-start-6" type="button" aria-label="Темная подложка" data-tip-dark="Темный фон" data-tip-light="Светлый фон">
+  <svg class="tone__moon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.5 10.2A5.8 5.8 0 0 1 5.8 2.5a5.8 5.8 0 1 0 7.7 7.7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  <svg class="tone__sun" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.05 3.05l1.4 1.4M11.55 11.55l1.4 1.4M3.05 12.95l1.4-1.4M11.55 4.45l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+</button>                    <div class="filmstrip__nav col col--md-4 col--md-start-9">
+            <button class="filmstrip__arrow filmstrip__arrow--prev js-strip-prev" type="button" aria-label="Предыдущий кадр">
+              <svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><line class="filmstrip__tail" x1="0" y1="20.54" x2="40" y2="20.54" stroke="currentColor" stroke-width="2"/><path d="M20.08 0.71 40 20.62 20.08 40.54" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+            <button class="filmstrip__arrow filmstrip__arrow--next js-strip-next" type="button" aria-label="Следующий кадр">
+              <svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><line class="filmstrip__tail" x1="0" y1="20.54" x2="40" y2="20.54" stroke="currentColor" stroke-width="2"/><path d="M20.08 0.71 40 20.62 20.08 40.54" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+          </div>
+                  </div>
+      </div>
+      
+    </div>
+
+    
+    <div class="sheet">
+
+      
+      
+      
+      
+      
+            
+      
+            <div class="grid sheet__row reveal">
+        <div class="col col--12 col--md-3 sheet__key">
+          <h2 class="caps">О выставке</h2>
+                  </div>
+        <div class="col col--12 col--md-9 col--md-start-4 col--lg-8 sheet__val">
+                    <div class="exhibition-text"><p>Александр Михайлович Родченко <nobr>(1891–1956) —</nobr> один из величайших представителей актуального искусства прошлого столетия, родоначальник беспредметной живописи, главный инженер конструктивизма, пионер советской фотографии, уже при жизни ставший ее классиком. Один из лучших русских фотографов-экспериментаторов середины <nobr><span class="nobr">20-го</span></nobr> века, положивший основу многим направлениям в фотоискусстве. На сегодняшний день Родченко — самый популярный русский фотограф, востребованный на Западе, чьи шедевры с успехом выставляются и закупаются крупнейшими мировыми музеями — MoMa (Нью-Йорк, США), Музеем Людвига (Кёльн, Германия), Фотомузеем Винтертура (Швейцария), Музеем истории г. Вены (Австрия), Русским музеем и многими другими. Направление в фотоискусстве, созданное А. Роденко, подарило русской фотографии многих известных фотографов <nobr><span class="nobr">30-х</span>,</nobr> таких как Аркадий Шайхет, Борис Игнатович, Марк Альперт.</p>
+<p>Московский Дом фотографии в течение 10 лет ежегодно проводил выставки Родченко, по кусочкам открывая его архив. Сканирование негативов заняло 4 года. В <nobr>2004</nobr> году Дом фотографии вручил Родченко премию за вклад в культуру — при жизни он не получил ни одной награды. Премия была передана наследникам Родченко, удивительной семье, которая работает как научно-исследовательский институт, и благодаря которой мы вообще сегодня имеем представление о русской фотографии 1920–<span class="nobr">1940-х</span> годов. Наследники решили, что истратят премию на выпуск монографии о Родченко, презентация которой состоится на открытии выставки.</p>
+<p>Русский авангард ХХ века — явление уникальное не только в российской, но и мировой культуре. Ослепительная энергия созидания, наработанная художниками этой великой эпохи до сих пор питает современную художественную культуру и каждого из нас, соприкасающегося с арт-продукцией эпохи русского модернизма. Александр Родченко, безусловно, был одним из главных генераторов творческих идей и общей духовной ауры этого времени. Живопись, дизайн, театр, кино, полиграфия, фотография — все области художественной культуры, в которые вторгался могучий талант этого очень красивого и очень сильного человека, претерпевали трансформацию, открывавшую принципиально новые пути развития.</p>
+<p>Начало <nobr><span class="nobr">1920-х</span></nobr> годов — «эпоха промежутка», пользуясь термином Виктора Шкловского, одного из лучших критиков и теоретиков того времени, момент, когда — пусть на короткое время, пусть иллюзорно — возник резонанс между художественным и социальным экспериментом. Именно в это время, в 1924 году, Александр Родченко, уже сложившийся и известный художник, поставивший в центр своей эстетики лозунг «Мы обязаны экспериментировать» (1), вторгается в фотографию. Результатом этого вторжения оказываются не только созданные им шедевры, вошедшие в классику мировой и российской фотографии, но и изменение представлений о природе фотографии и роли фотографа. В фотографию вносится проектное мышление. Она оказывается не только отражением действительности, но и становится способом визуальной презентации динамических мыслительных конструкций.</p>
+<p>Родченко внедрил в фотографию идеологию конструктивизма, разработал методический инструментарий ее реализации. Открытые им приемы стремительно тиражировались. Их использовали как его ученики и единомышленники, так и эстетические и политические оппоненты. Однако само по себе использование «метода Родченко», включавшего открытую им диагональную композицию, ракурсную съемку и др. приемы, не гарантировало автоматически художественного масштаба фотографии. Практика Родченко-фотографа оказалась замешанной не только и не столько на формальных приемах, за которые его беспощадно критиковали уже с конца <nobr><span class="nobr">1920-х</span></nobr> годов, сколько на глубокой внутренней романтике, присущей ему еще в студенческие годы (достаточно вспомнить его удивительные письма-сказки, которые он писал Варваре Степановой в первые годы их знакомства).</p>
+<p>Это романтическое начало, заложенное в детстве, проведенном за кулисами театра, где работал его отец, трансформировалось в мощное утопическое мышление Родченко-конструктивиста, верившего в возможность позитивного преображения мира и человека. В <nobr><span class="nobr">1920-е</span></nobr> годы Родченко в каждой новой фотографической серии ставит новые задачи и создает манифесты о том, какой должна стать фотография и жизнь, преображенная конструктивистским художественным началом. В <nobr><span class="nobr">1930-е</span>,</nobr> особенно в конце <nobr><span class="nobr">1930-х</span>,</nobr> измученный критикой и травлей, он пытается анализировать и жизнь, и художественную практику, в том числе собственную, эволюция которой во многом определила сложившуюся позже эстетику социалистического реализма. Кстати, во всей истории русской фотографии первой половины ХХ века Александр Родченко — единственный, кто благодаря своим печатным статьям и дневниковым записям оставил уникальные свидетельства художественной рефлексии фотографа-мыслителя, осуществлявшего свое творчество сознательно.</p>
+<p>Устав от непрерывных революционных преобразований, создавших реальность, далекую от идеалов, вдохновлявших ранний период его творчества, 12 февраля 1943 года он отмечает в дневнике: «Искусство — это служение народу, а народ ведут кто куда. А мне хочется вести народ к искусству, а не искусством вести куда-то. Рано родился я или поздно? Надо отделить искусство от политики...» (2).</p>
+<p>Александру Родченко, преданному друзьями и учениками, пережившему гонения и лишенному возможности работать и зарабатывать на жизнь, участвовать в выставках, исключенному из Союза художников, тяжело болевшему в последние годы жизни, повезло. У него была семья: друг и соратник Варвара Степанова, дочь Варвара Родченко, ее муж Николай Лаврентьев, его внук Александр Лаврентьев и его семья — небольшой, но очень сплоченный клан, заряженный творческой энергией. Как и для Александра Родченко, творчество стало главным в их жизни. А еще они посвятили эту жизнь сохранению наследия Александра Родченко и служению фотографии. Благодаря им работы Родченко заново узнал мир и его страна. Если бы не было этой семьи, возможно, не появился бы и первый фотографический музей в России — Московский Дом фотографии. В доме Родченко, вместе с семьей Родченко мы открывали и изучали историю русской фотографии, которую нельзя представить без Александра Родченко.</p>
+<p>Ольга Свиблова, директор музея «Московский Дом фотографии»</p>
+<p>(1) Александр Родченко. Опыты будущего. — М.: 1996 — с. 199-200.<br>(2) Александр Родченко. — Там же. — с. 282.</p></div>
+                  </div>
+      </div>
+      
+            <div class="grid sheet__row reveal">
+        <div class="col col--12 col--md-3 sheet__key">
+          <h2 class="caps">Куратор</h2>
+                  </div>
+        <p class="col col--12 col--md-9 col--md-start-4 col--lg-8 sheet__val"><span class="curator">Ольга Свиблова</span></p>
+      </div>
+      
+      
+                        
+      
+                  <div class="grid sheet__row reveal">
+        <div class="col col--12 col--md-3 sheet__key">
+          <h2 class="caps">Площадка</h2>
+                  </div>
+        <div class="col col--12 col--md-9 col--md-start-4 col--lg-8 sheet__val"><ul class="shows"><li class="shows__item"><p class="shows__when"><time datetime="2025-01-24">24<span class="head-date__sep">.</span>01</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2025-03-16">16<span class="head-date__sep">.</span>03<span class="head-date__sep">.</span>2025</time></p><p class="shows__where"><span class="shows__place">Нижегородский государственный художественный музей</span><span class="shows__address">Нижний Новгород, пл. Минина и Пожарского, 2/2</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2018-10-26">26<span class="head-date__sep">.</span>10<span class="head-date__sep">.</span>2018</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2019-01-20">20<span class="head-date__sep">.</span>01<span class="head-date__sep">.</span>2019</time></p><p class="shows__where"><span class="shows__place">Музей искусств и ремесел</span><span class="shows__address">Хорватия, Загреб, пл. Республики Хорватия, 10</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2018-06-18">18<span class="head-date__sep">.</span>06</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2018-09-23">23<span class="head-date__sep">.</span>09<span class="head-date__sep">.</span>2018</time></p><p class="shows__where"><span class="shows__place">Palazzetto Baviera</span><span class="shows__address">Италия, Сенигаллия, Пьяцца дель Дука, 1</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2018-03-29">29<span class="head-date__sep">.</span>03</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2018-05-27">27<span class="head-date__sep">.</span>05<span class="head-date__sep">.</span>2018</time></p><p class="shows__where"><span class="shows__place">Real Albergo dei Poveri</span><span class="shows__address">Италия, Палермо, Корсо Калатафими, 217</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2016-02-27">27<span class="head-date__sep">.</span>02</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2016-05-08">8<span class="head-date__sep">.</span>05<span class="head-date__sep">.</span>2016</time></p><p class="shows__where"><span class="shows__place">Museo d’Arte al LAC</span><span class="shows__address">Швейцария, Лугано, пьяцца Бернардино Луини, 6</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2013-10-05">5<span class="head-date__sep">.</span>10<span class="head-date__sep">.</span>2013</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2014-01-12">12<span class="head-date__sep">.</span>01<span class="head-date__sep">.</span>2014</time></p><p class="shows__where"><span class="shows__place">Палаццо Те</span><span class="shows__address">Италия, Мантуя, Виале Те, 13</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2013-06-11">11<span class="head-date__sep">.</span>06</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2013-08-25">25<span class="head-date__sep">.</span>08<span class="head-date__sep">.</span>2013</time></p><p class="shows__where"><span class="shows__place">Художественный музей Рейкьявика</span><span class="shows__address">Исландия, Рейкьявик, ул. Флокагата, 24</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2012-05-22">22<span class="head-date__sep">.</span>05</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2012-08-19">19<span class="head-date__sep">.</span>08<span class="head-date__sep">.</span>2012</time></p><p class="shows__where"><span class="shows__place">WestLicht. Schauplatz für Fotografie</span><span class="shows__address">Австрия, Вена, Вестбанштрассе, 40</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2011-10-10">10<span class="head-date__sep">.</span>10<span class="head-date__sep">.</span>2011</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2012-01-08">8<span class="head-date__sep">.</span>01<span class="head-date__sep">.</span>2012</time></p><p class="shows__where"><span class="shows__place">Национальный музей Кракова</span><span class="shows__address">Польша, Краков, ул. 3 Мая, 1</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2011-10-10">10<span class="head-date__sep">.</span>10<span class="head-date__sep">.</span>2011</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2012-01-08">8<span class="head-date__sep">.</span>01<span class="head-date__sep">.</span>2012</time></p><p class="shows__where"><span class="shows__place">Palazzo delle Esposizioni</span><span class="shows__address">Италия, Рим, виа Национале, 194</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2011-05-28">28<span class="head-date__sep">.</span>05</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2011-09-15">15<span class="head-date__sep">.</span>09<span class="head-date__sep">.</span>2011</time></p><p class="shows__where"><span class="shows__place">Музей фотографии города Винтертур</span><span class="shows__address">Швейцария, Винтертур, Грубенштрассе, 44/45</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2010-10-10">10<span class="head-date__sep">.</span>10<span class="head-date__sep">.</span>2010</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2011-01-08">8<span class="head-date__sep">.</span>01<span class="head-date__sep">.</span>2011</time></p><p class="shows__where"><span class="shows__place">Пинакотека</span><span class="shows__address">Бразилия, Сан-Паулу, Праса-да-Луш, 2</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2009-11-14">14<span class="head-date__sep">.</span>11<span class="head-date__sep">.</span>2009</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2010-02-06">6<span class="head-date__sep">.</span>02<span class="head-date__sep">.</span>2010</time></p><p class="shows__where"><span class="shows__place">Музей фотографии города Амстердама</span><span class="shows__address">Нидерланды, Амстердам, Кейзершрахт, 609</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2009-11-14">14<span class="head-date__sep">.</span>11<span class="head-date__sep">.</span>2009</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2010-02-06">6<span class="head-date__sep">.</span>02<span class="head-date__sep">.</span>2010</time></p><p class="shows__where"><span class="shows__place">Институт Морейра Саллес</span><span class="shows__address">Бразилия, Рио-де-Жанейро, Руа Маркес де Сао Виченте, 476</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2008-09-12">12<span class="head-date__sep">.</span>09<span class="head-date__sep">.</span>2008</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2009-08-18">18<span class="head-date__sep">.</span>08<span class="head-date__sep">.</span>2009</time></p><p class="shows__where"><span class="shows__place">The Gropius Bau</span><span class="shows__address">Германия, Берлин, Шаперштрассе, 24</span></p></li><li class="shows__item"><p class="shows__when"><time datetime="2008-02-07">7<span class="head-date__sep">.</span>02</time> <span class="head-date__sep head-date__sep--slash">/</span> <time datetime="2008-04-27">27<span class="head-date__sep">.</span>04<span class="head-date__sep">.</span>2008</time></p><p class="shows__where"><span class="shows__place">Hayward Gallery</span><span class="shows__address">Великобритания, Лондон, Бельведер-роуд, SE1 8XX</span></p></li></ul></div>
+      </div>
+      
+      
+                        
+      
+                  <div class="grid sheet__row reveal">
+        <div class="col col--12 col--md-3 sheet__key">
+          <h2 class="caps">Партнеры</h2>
+                  </div>
+        <div class="col col--12 col--md-9 col--md-start-4 col--lg-8 sheet__val"><section class="partners" aria-label="Партнеры" style="--row:48"><div class="partners__group"><ul class="partners__list"><li class="partners__item"><a href="https://www.zagreb.hr/welcome/1979" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/zagreb-2019.jpg" alt="Дни Москвы в Загребе" style="--h:44" loading="lazy" decoding="async"></a></li></ul><p class="partners__label">В рамках Дней Москвы в Загребе</p></div><div class="partners__group"><ul class="partners__list"><li class="partners__item"><a href="http://www.silver.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/silverrain.png" alt="Серебряный дождь" style="--h:39" loading="lazy" decoding="async"></a></li></ul><p class="partners__label">Генеральный радиопартнер</p></div><div class="partners__group"><ul class="partners__list"><li class="partners__item"><a href="http://www.profile.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/94f80ad3dedc337871476871cb6d4864.png" alt="Журнал «Профиль»" style="--h:26" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.gazeta.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/7cbb9c6979d4d5c5d3b9188b30d590b1.png" alt="Газета.ru" style="--h:22" loading="lazy" decoding="async"></a></li></ul><p class="partners__label">Стратегические информационные партнеры</p></div><div class="partners__group"><ul class="partners__list"><li class="partners__item"><a href="http://www.theartnewspaper.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/theartnewspaper.png" alt="The Art Newspaper Russia" style="--h:48" loading="lazy" decoding="async"></a></li></ul><p class="partners__label">Профильный медиапартнер</p></div><div class="partners__group"><ul class="partners__list"><li class="partners__item"><a href="http://www.1tv.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/1tv.svg" alt="Первый канал" style="--h:44" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.rosphoto.com/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/3ace594e19e8d4aa2fcc74882b4855a4.png" alt="RosPhoto" style="--h:26" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://thevanderlust.com/ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/eec4a8aa36565656fb03c4f59baf6d2b.png" alt="The Vanderlust" style="--h:28" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.ruspioner.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/da4d553c8f078e3ef2cc7d2fbe9c8b18.png" alt="Русский пионер" style="--h:30" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.photographer.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/3249389e1cb36f9257f457dc38069f94.png" alt="Photographer.ru" style="--h:18" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.lecourrierderussie.com/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/le-courrie2016.png" alt="Courrier de Russie" style="--h:23" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.iskusstvo-info.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/eb960bc12a6ea0c5aba96188568bd151.png" alt="Искусство. Издается с 1933 года" style="--h:20" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.di.mmoma.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/68f55291f37d4de0886459030ab3ab7f.png" alt="Диалог Искусств" style="--h:48" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://bleek-magazine.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/bleek-logo.png" alt="Bleek-magazine" style="--h:35" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.arttube.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/f76c48674e6dc57437fcc6bc7a18d9dd.png" alt="ArtTube" style="--h:43" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.artguide.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/artguide.png" alt="Арт-Гид" style="--h:30" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://www.sncmedia.ru/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/sncmedia.png" alt="SNC" style="--h:18" loading="lazy" decoding="async"></a></li><li class="partners__item"><a href="http://urbanrooms.media/" target="_blank" rel="noopener nofollow"><img class="partners__logo" src="/img/partners/urban-rooms.png" alt="urbanrooms.media" style="--h:36" loading="lazy" decoding="async"></a></li></ul><p class="partners__label">Информационные партнеры</p></div></section></div>
+      </div>
+      
+    </div>
+
+    
+                            
+    <section class="exhibitions-group reveal">
+      <div class="grid">
+        <h2 class="caps col col--12">Как это было</h2>
+      </div>
+      <div class="filmstrip js-filmstrip">
+      <ul class="filmstrip__track" tabindex="0" role="region" aria-label="Репортаж с открытия, прокрутка по горизонтали">
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/f6f/f6f64734668d425ebc5b4b14975a5803.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 1">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/085/0852a450d392beb6aabd4e799e379123.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 2">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/cb6/cb66202e71db7b934cfeed8389ffdbc7.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 3">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/ef3/ef36f9d2be8ae968cd82b22ea8d5c0fd.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 4">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/78c/78c60e1bcb0bb474c84189fb93b5e591.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 5">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/31b/31b776358575f7ab078e3688f474febe.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 6">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/117/11749e5986fa47df4c00d9cbd8c09d5c.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 7">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/9b4/9b44c284fbbc34c95060d52504e7ecb2.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 8">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/f6b/f6b2cb926a9f2792232f545458e1fc3a.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 9">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/804/804dcf6b08de4316ae71347dbe1ec1be.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 10">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/462/4626881b23375809b04de98a70540558.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 11">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/1a5/1a5b49340a337dba24eed6304d0741e7.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 12">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/9fe/9fe6aa32bdde85b2e3d895220fa5c44f.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 13">
+      </li>
+                  <li class="filmstrip__slide" data-caption="">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/ddc/ddccc17391a561bef66be736fabdd429.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 14">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/261/261998e181fb47cf4dfce5bfca270f8b.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 15">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/f5c/f5cd7f487ede52d0e2777f3d6bcc732c.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 16">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/5a7/5a74c0d41b7d509be68fc6be7fa73551.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 17">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/900/900afde8421e9396baf3c6dbef419ab8.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 18">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/984/9842edd4765947c3c0fa9dbb3486470b.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 19">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/171/1714be875b5912a5a7a3e7ec5a5ba45a.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 20">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/d9a/d9a2fe14c935bed815bb8158f5dfb129.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 21">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/a57/a579493da34341e0a4aabc484a61704e.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 22">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/7bf/7bfb91870ee3707d6e9e09d116d975d7.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 23">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/6b4/6b458e508ae7e7502193d35fc685f121.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 24">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/898/8985c25eec0623d23715adc156cce83f.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 25">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/f9a/f9a9dd2cf8ca5353d601c96a31c34be4.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 26">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/66b/66bf1aaf043df62759bd23093e7d41e8.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 27">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/aa9/aa91db9cdc2f66e9158f5d87915515c3.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 28">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/447/4478fdfa617f609134577f5df0108d7e.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 29">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/8de/8deec24ad6343bcab833916d8f0443ad.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 30">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/65e/65ed0839f095bf4f4c146117bb8ca924.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 31">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/d29/d290210c7bef596867d48153a8b1f33a.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 32">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Вена. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/65c/65c7c49da50a2fccd0f343d6422241b1.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 33">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/677/677bb115e1ab9f82ae80b53eef9fa359.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 34">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/4b2/4b246b4013d7d79060b862d3f699fe68.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 35">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/9f8/9f8336943af321c165e16e822532a9c7.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 36">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/521/521010da8c7b40a5d0e39543d9fbada1.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 37">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/2ed/2ed9fbe9767eec5cc0848414d8b5da25.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 38">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/a7d/a7dabb044fdb54850528f4fe5626f0a3.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 39">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/c3d/c3d81bb8cc3ed84650ea95af0f36b71f.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 40">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/ec1/ec19d4aa9ade5449f53a9e9e263028d8.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 41">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/f8c/f8c144c345ed57f56d2ed372c5ee93b0.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 42">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/901/901d9af30193c9697acd2d41a5222620.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 43">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/140/140fe0e8ff1b356f24c198b6a74f0afc.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 44">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/273/27337e96d605ef05d02e80bdfd9fc42b.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 45">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/435/43519370f0a9f6aa7a94f4e9887ad167.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 46">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/4d2/4d2b27ef753acf36bab1c51f278135ff.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 47">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/269/269b1d8a4a4eaee1aa6904be2b1e9b9f.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 48">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/a2e/a2ea5ca2bd3a386274bc78ca3e77745d.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 49">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/902/902fdba7be037251690facf7cc963705.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 50">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/af0/af0429686c0eb3fa99dbf9a0659949c8.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 51">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/bcc/bcc87519b85834e81e1739183ec4e03c.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 52">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/0b2/0b2a7687e2f6b0fa745ad9e411eb83b9.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 53">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Краков. © Сергей Бурасовский">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/aff/aff2b361c3246cfbdbcd4834124b739f.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 54">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Нижний Новгород">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/dcc/1orol9ilphofkppmi3krxfnqw62dy3yp.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 55">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Нижний Новгород">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/ef1/ekwgmfvicy2eyk9j4ow08eq6p87j269m.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 56">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Нижний Новгород">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/1d3/kaq3jbgydjwfgs2e5p1qury1zdgy1p7o.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 57">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Нижний Новгород">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/c15/rcb8bvp9ei1nzahwsx4yxfq5r7kr77pp.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 58">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Нижний Новгород">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/3c7/4tom4ynz4q1edepl9q9o7ktmnwp8w3wy.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 59">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Нижний Новгород">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/578/hlj2jszxo2noquj6kic2yvc7ie2fi9ok.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 60">
+      </li>
+                  <li class="filmstrip__slide" data-caption="Нижний Новгород">
+        <img class="filmstrip__image" src="/assets/mamm/upload/iblock/576/y7sz1bd5rj4tnpzlcjkceirf3fgrsm9s.JPG" loading="lazy" decoding="async"
+             alt="Революция в фотографии. Открытие, кадр 61">
+      </li>
+            </ul>
+      <div class="filmstrip__bar" aria-hidden="true"></div>      <div class="grid">
+      <p class="filmstrip__caption js-filmstrip-caption col col--12 col--md-5 col--lg-3"></p>
+      
+<button class="tone js-tone col col--md-3 col--md-start-6" type="button" aria-label="Темная подложка" data-tip-dark="Темный фон" data-tip-light="Светлый фон">
+  <svg class="tone__moon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.5 10.2A5.8 5.8 0 0 1 5.8 2.5a5.8 5.8 0 1 0 7.7 7.7Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  <svg class="tone__sun" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3.05 3.05l1.4 1.4M11.55 11.55l1.4 1.4M3.05 12.95l1.4-1.4M11.55 4.45l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+</button>            <div class="filmstrip__nav col col--md-4 col--md-start-9">
+        <button class="filmstrip__arrow filmstrip__arrow--prev js-strip-prev" type="button" aria-label="Предыдущий кадр">
+          <svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><line class="filmstrip__tail" x1="0" y1="20.54" x2="40" y2="20.54" stroke="currentColor" stroke-width="2"/><path d="M20.08 0.71 40 20.62 20.08 40.54" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+        <button class="filmstrip__arrow filmstrip__arrow--next js-strip-next" type="button" aria-label="Следующий кадр">
+          <svg viewBox="0 0 42 42" fill="none" aria-hidden="true"><line class="filmstrip__tail" x1="0" y1="20.54" x2="40" y2="20.54" stroke="currentColor" stroke-width="2"/><path d="M20.08 0.71 40 20.62 20.08 40.54" stroke="currentColor" stroke-width="2"/></svg>
+        </button>
+      </div>
+            </div>
+      </div>
+    </section>
+    
+  </main>
+
+  
+          <footer class="footer">
+
+    <div class="grid footer__top">
+      
+      <div class="col col--12 col--md-8 footer__mark" aria-hidden="true">
+        <svg viewBox="0 0 892 206.083" fill="currentColor">
+          <path d="M324.503 117.908C315.174 117.908 307.586 125.266 307.586 134.312C307.586 143.359 315.174 150.717 324.503 150.717C333.833 150.717 341.421 143.359 341.421 134.312C341.421 125.266 333.833 117.908 324.503 117.908Z"/>
+          <path d="M832.566 0H812.796L762.694 171.325H761.221L710.751 0H690.981L641.002 170.955H639.406L589.919 0H570.148L520.292 170.585H518.696L468.472 0.123255H448.702L398.723 170.215H397.127L334.991 0.24651H315.221L252.594 169.846H250.998L200.774 0.24651H181.003L130.902 169.476H129.306L79.0815 0.24651H59.3111L0 200.66L18.6652 206.083L68.3981 35.3743H69.7489L119.113 206.083H140.235H140.357L190.213 35.744H191.441L240.806 206.083L262.05 205.959L324.308 36.1138H325.659L387.794 206.083H408.056L457.911 36.6068H459.139L508.627 205.959H529.748L579.358 36.9766H580.586L629.95 205.959H650.335L700.068 37.3463H701.419L750.783 205.836H772.395L822.006 37.5928H823.234L872.598 206.083L892 200.29L832.566 0Z"/>
+        </svg>
+      </div>
+
+      <div class="col col--12 col--md-4 col--md-start-9 col--lg-3 col--lg-start-10 footer__official">
+        <a class="footer__dk" href="https://www.mos.ru/kultura/" target="_blank" rel="noopener">
+          <img class="footer__brand" src="/img/footer/dk.svg" width="157" height="60" alt="Департамент культуры города Москвы">
+        </a>
+        <ul class="footer__links">
+          <li><a href="/museum/documents/">Открытая информация</a></li>
+          <li><a href="https://bus.gov.ru/pub/independentRating/list" target="_blank" rel="noopener">Независимая оценка качества</a></li>
+          <li><a href="/museum/anticorrupt/">Противодействие коррупции</a></li>
+          <li><a href="/museum/disabilities/">Доступность</a></li>
+          <li><a href="mailto:mkai@culture.mos.ru">Обратная связь</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid footer__row">
+      <div class="col col--12 col--md-8 footer__contacts">
+        <p>
+          <a class="caps tel" href="tel:+74956371100">+7 (495) 637-11-00</a><br>
+          <a href="mailto:mkai@culture.mos.ru">mkai@culture.mos.ru</a>
+        </p>
+        <address class="footer__address">
+          119034, Москва,<br>
+          ул. Остоженка, 16        </address>
+        
+        <ul class="social">
+  <li><a class="social__link" href="https://vk.com/mamm_mdf" target="_blank" rel="noopener"><span class="visually-hidden">ВКонтакте</span><svg class="social__icon" viewBox="3.75 7 16.61 10.59" style="--h:18px" fill="currentColor" aria-hidden="true"><path d="M6.79 7.3H4.05c.13 6.24 3.25 9.99 8.72 9.99h.31v-3.57c2.01.2 3.53 1.67 4.14 3.57h2.84c-.78-2.84-2.83-4.41-4.11-5.01 1.28-.74 3.08-2.54 3.51-4.98h-2.58c-.56 1.98-2.22 3.78-3.8 3.95V7.3H10.5v6.92c-1.6-.4-3.62-2.34-3.71-6.92Z"/></svg></a></li>
+  <li><a class="social__link social__link--tg" href="https://t.me/multimediaartmuseum" target="_blank" rel="noopener"><span class="visually-hidden">Телеграм</span><svg class="social__icon" viewBox="4.24 6.92 13.63 11.4" style="--h:23px" fill="currentColor" aria-hidden="true"><path d="M16.906 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a></li>
+  
+  
+  <li><a class="social__link" href="https://dzen.ru/mamm" target="_blank" rel="noopener"><span class="visually-hidden">Дзен</span><svg class="social__icon" viewBox="0 0 28 28" style="--h:24px" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M13.943 28h.112c5.56 0 8.788-.56 11.074-2.78 2.331-2.354 2.87-5.603 2.87-11.142v-.156c0-5.537-.539-8.765-2.87-11.143C22.845.56 19.594 0 14.057 0h-.112c-5.56 0-8.79.56-11.076 2.78C.54 5.133 0 8.384 0 13.921v.156c0 5.537.538 8.765 2.87 11.143C5.133 27.44 8.384 28 13.942 28 M24.667 13.788a.203.203 0 0 0-.193-.2c-3.827-.145-6.157-.633-7.786-2.262-1.633-1.633-2.12-3.964-2.265-7.8a.2.2 0 0 0-.2-.193h-.446a.203.203 0 0 0-.2.193c-.145 3.834-.632 6.167-2.265 7.8-1.631 1.63-3.959 2.117-7.786 2.262a.2.2 0 0 0-.193.2v.447c0 .107.086.195.193.2 3.827.145 6.157.633 7.786 2.263 1.63 1.63 2.116 3.954 2.263 7.775a.2.2 0 0 0 .2.193h.448a.203.203 0 0 0 .2-.194c.147-3.82.633-6.145 2.263-7.774 1.631-1.632 3.96-2.118 7.787-2.263a.2.2 0 0 0 .193-.2v-.447z"/></svg></a></li>
+</ul>      </div>
+
+      
+      <ul class="col col--12 col--md-4 col--md-start-9 col--lg-3 col--lg-start-10 footer__badges">
+        <li>
+          <button class="badge js-a11y" type="button" aria-pressed="false" title="Версия для слабовидящих">
+            <span class="visually-hidden">Версия для слабовидящих</span>
+            <svg class="badge__pic" viewBox="0 0 32 20" width="30" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+              <circle cx="7" cy="11" r="5.5"/>
+              <circle cx="25" cy="11" r="5.5"/>
+              <path d="M12.5 10.5c1.6-1.8 5.4-1.8 7 0"/>
+              <path d="M1 7l2 2M31 7l-2 2"/>
+            </svg>
+          </button>
+        </li>
+        <li>
+          <a class="badge" href="/museum/disabilities/" title="Для посетителей с ограниченными возможностями">
+            <span class="visually-hidden">Для посетителей с ограниченными возможностями</span>
+            <svg class="badge__pic" viewBox="0 0 21 24.6447" width="21" height="25" fill="currentColor" aria-hidden="true">
+              <path d="M18.5205 19.8466L15.2285 12.4074H7.55358L7.40451 10.4291H12.2748V8.5679H7.26364L6.94739 4.38556C8.15245 4.37859 9.12765 3.39923 9.12765 2.19278C9.12765 0.980767 8.1455 0 6.93488 0C5.72425 0 4.7421 0.982158 4.7421 2.19278C4.7421 2.55916 4.83404 2.90467 4.99286 3.20839L5.83015 14.2686H14.019L17.5492 22.2513L21 20.847L20.2993 19.1223L18.5205 19.8466Z"/>
+              <path d="M8.36723 22.7878C4.78404 22.7878 1.86956 19.8915 1.86956 16.3333C1.86956 14.16 2.96178 12.2376 4.62936 11.0686L4.47194 8.99558C1.81802 10.3901 0 13.1526 0 16.3331C0 20.9153 3.75295 24.6447 8.36719 24.6447C11.5018 24.6447 14.2297 22.9158 15.6602 20.3721L14.6265 18.0358C13.8728 20.7706 11.3528 22.7878 8.36723 22.7878Z"/>
+            </svg>
+          </a>
+        </li>
+        <li>
+          <span class="badge badge--age"><span class="visually-hidden">Возрастное ограничение: </span>12+</span>
+        </li>
+        
+        
+      </ul>
+    </div>
+
+    <div class="grid footer__bottom">
+      <p class="col col--12 col--md-8">© Мультимедиа Арт Музей, Москва, 2026</p>
+      <ul class="col col--12 col--md-4 col--md-start-9 col--lg-3 col--lg-start-10 footer__marks">
+        <li><a href="https://kultura.mos.ru" target="_blank" rel="noopener"><img class="footer__brand" src="/img/footer/kultura.svg" width="97" height="23" alt="Культура Москвы"></a></li>
+      </ul>
+    </div>
+
+  </footer>
+
+  
+  <div class="cookie js-cookie" hidden>
+    
+    <p class="cookie__text">Сайт сохраняет файлы cookie — они помнят ваши настройки, например режим повышенной доступности. Оставаясь на сайте, вы соглашаетесь с <a
+       href="/museum/personal-data/">соглашением об обработке персональных данных</a>.</p>
+    <button class="ticket" type="button">Принять</button>
+  </div>
+
+  <script>
+  (function (m, e, t, r, i, k, a) { m[i] = m[i] || function () { (m[i].a = m[i].a || []).push(arguments); };
+  m[i].l = 1 * new Date();
+  for (var j = 0; j < document.scripts.length; j++) { if (document.scripts[j].src === r) { return; } }
+  k = e.createElement(t); a = e.getElementsByTagName(t)[0]; k.async = 1; k.src = r; a.parentNode.insertBefore(k, a); })
+  (window, document, 'script', 'https://mc.yandex.ru/metrika/tag.js', 'ym');
+  ym(12144841, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true, webvisor: true });
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/12144841" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+<script async src="https://culturaltracking.ru/static/js/spxl.js?pixelId=41415" data-pixel-id="41415"></script>
+
+</div>
+
+<div class="menu js-menu" id="site-menu" inert>
+  <nav class="menu__inner container" tabindex="-1" aria-label="Основная навигация">
+    
+    
+    
+    <div class="grid menu__grid" style="--n: 9">
+
+      
+      <ul class="menu__list col col--12 col--md-7 col--md-start-6"><li class="menu__item" style="--i: 0"><a class="menu__link" href="/museum/">Музей</a></li><li class="menu__item" style="--i: 1"><a class="menu__link" href="/exhibitions/" aria-current="page">Выставки</a></li><li class="menu__item" style="--i: 2"><a class="menu__link" href="/museum/excursions/">Экскурсии</a></li><li class="menu__item" style="--i: 3"><a class="menu__link" href="/events/">События</a></li><li class="menu__item" style="--i: 4"><a class="menu__link" href="/festivals/">Биеннале</a></li><li class="menu__item" style="--i: 5"><a class="menu__link" href="/shop/">Магазин</a></li><li class="menu__item" style="--i: 6"><a class="menu__link menu__link--out" href="https://www.mamm-edu.ru/" rel="noopener">Образование<svg class="arrow menu__out" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 13.5 13.5 2.5M5 2.5h8.5V11" stroke="currentColor" stroke-width="2"/></svg></a></li><li class="menu__item" style="--i: 7"><a class="menu__link menu__link--out" href="https://mdfschool.ru/events/" rel="noopener">Школа Родченко<svg class="arrow menu__out" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 13.5 13.5 2.5M5 2.5h8.5V11" stroke="currentColor" stroke-width="2"/></svg></a></li><li class="menu__item" style="--i: 8"><a class="menu__link" href="/support/">Поддержать музей</a></li></ul>
+
+      
+      <div class="menu__tools" aria-label="Язык и поиск">
+        <a class="lang caps" href="/en/exhibitions/revolution-in-photography/" hreflang="en" title="Язык сайта">En</a>        <a class="menu__search js-search-open" href="/search/"
+           aria-label="Поиск по сайту">
+          <svg class="icon-search" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+  <circle cx="8.5" cy="8.5" r="6" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M13 13l5 5" stroke="currentColor" stroke-width="1.6"/>
+</svg>        </a>
+      </div>
+
+      
+      <div class="col col--12 col--md-4 menu__facts">
+
+        
+        <section class="menu__fact">
+          <p class="menu__label menu__label--status"><span class="status"><span class="status__dot" aria-hidden="true"></span>Музей откроется во вторник в 12:00</span></p>
+          
+                    <p class="menu__row">
+            <span>Вторник — воскресенье</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__val">12:00 — 21:00</span>
+          </p>
+          <p class="menu__row">
+            <span>Выходной</span>
+            <span class="menu__dots" aria-hidden="true"></span>
+            <span class="menu__val">понедельник</span>
+          </p>
+                  </section>
+
+        
+        <section class="menu__fact">
+          <p class="menu__label"><a href="tel:+74956371100">+7 (495) 637-11-00</a></p>
+          <p class="menu__line">Москва, ул. Остоженка, 16</p>
+          <p class="menu__line"><a href="mailto:mkai@culture.mos.ru">mkai@culture.mos.ru</a></p>
+          
+          <div class="menu__social"><ul class="social">
+  <li><a class="social__link" href="https://vk.com/mamm_mdf" target="_blank" rel="noopener"><span class="visually-hidden">ВКонтакте</span><svg class="social__icon" viewBox="3.75 7 16.61 10.59" style="--h:18px" fill="currentColor" aria-hidden="true"><path d="M6.79 7.3H4.05c.13 6.24 3.25 9.99 8.72 9.99h.31v-3.57c2.01.2 3.53 1.67 4.14 3.57h2.84c-.78-2.84-2.83-4.41-4.11-5.01 1.28-.74 3.08-2.54 3.51-4.98h-2.58c-.56 1.98-2.22 3.78-3.8 3.95V7.3H10.5v6.92c-1.6-.4-3.62-2.34-3.71-6.92Z"/></svg></a></li>
+  <li><a class="social__link social__link--tg" href="https://t.me/multimediaartmuseum" target="_blank" rel="noopener"><span class="visually-hidden">Телеграм</span><svg class="social__icon" viewBox="4.24 6.92 13.63 11.4" style="--h:23px" fill="currentColor" aria-hidden="true"><path d="M16.906 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a></li>
+  
+  
+  <li><a class="social__link" href="https://dzen.ru/mamm" target="_blank" rel="noopener"><span class="visually-hidden">Дзен</span><svg class="social__icon" viewBox="0 0 28 28" style="--h:24px" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M13.943 28h.112c5.56 0 8.788-.56 11.074-2.78 2.331-2.354 2.87-5.603 2.87-11.142v-.156c0-5.537-.539-8.765-2.87-11.143C22.845.56 19.594 0 14.057 0h-.112c-5.56 0-8.79.56-11.076 2.78C.54 5.133 0 8.384 0 13.921v.156c0 5.537.538 8.765 2.87 11.143C5.133 27.44 8.384 28 13.942 28 M24.667 13.788a.203.203 0 0 0-.193-.2c-3.827-.145-6.157-.633-7.786-2.262-1.633-1.633-2.12-3.964-2.265-7.8a.2.2 0 0 0-.2-.193h-.446a.203.203 0 0 0-.2.193c-.145 3.834-.632 6.167-2.265 7.8-1.631 1.63-3.959 2.117-7.786 2.262a.2.2 0 0 0-.193.2v.447c0 .107.086.195.193.2 3.827.145 6.157.633 7.786 2.263 1.63 1.63 2.116 3.954 2.263 7.775a.2.2 0 0 0 .2.193h.448a.203.203 0 0 0 .2-.194c.147-3.82.633-6.145 2.263-7.774 1.631-1.632 3.96-2.118 7.787-2.263a.2.2 0 0 0 .193-.2v-.447z"/></svg></a></li>
+</ul></div>
+        </section>
+
+      </div>
+
+    </div>
+  </nav>
+</div>
+
+<div class="menu__fog" aria-hidden="true"></div>
+
+
+
+
+<div class="menu menu--ticket js-menu" id="ticket-menu" inert>
+  <nav class="menu__inner container" tabindex="-1" aria-label="Билеты и экскурсии">
+    <div class="grid menu__grid" style="--n: 3">
+      <ul class="menu__list col col--12 col--md-7 col--md-start-6">
+        <li class="menu__item" style="--i: 0"><a class="menu__link js-buy-ticket" href="https://widget.afisha.yandex.ru/w/events/933566?clientKey=c4501e7a-ffcd-4ec3-a9fd-052003351418&amp;regionId=213" data-afisha-event="933566" target="_blank" rel="noopener">Билет на выставку</a></li>
+        <li class="menu__item" style="--i: 1"><a class="menu__link" href="/museum/tickets/">Цены на билеты</a></li>        <li class="menu__item" style="--i: 2"><a class="menu__link" href="/museum/excursions/">Экскурсии</a></li>      </ul>
+    </div>
+  </nav>
+</div>
+<div class="menu__fog" aria-hidden="true"></div><div class="search-veil js-spotlight" role="dialog" aria-modal="true" aria-label="Поиск по сайту" inert>
+  <div class="container search-veil__inner">
+    
+    <form class="searchbar search-veil__form" role="search" action="/search/" method="get">
+  <div class="searchbar__field">
+    <label class="visually-hidden" for="veil-input">Поисковый запрос</label>
+    <input class="searchbar__input js-spotlight-input" id="veil-input" type="search" name="query"
+           value="" autocomplete="off"
+           spellcheck="false" autocorrect="off" autocapitalize="off" required minlength="3">
+    <button class="searchbar__go" type="submit">
+      <svg class="icon-search" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+  <circle cx="8.5" cy="8.5" r="6" stroke="currentColor" stroke-width="1.6"/>
+  <path d="M13 13l5 5" stroke="currentColor" stroke-width="1.6"/>
+</svg>      <span class="visually-hidden">Найти</span>
+    </button>
+  </div>
+</form>  </div>
+</div>
+<script src="/assets/mamm/js/main.js?v=1797500821" defer></script>
+</body>
+</html>
